@@ -1,0 +1,101 @@
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #fff;
+    -fx-padding: 32 0 32 0;
+    -fx-min-width: 240;
+    -fx-effect: dropshadow(gaussian, #e5e7eb, 8, 0, 0, 0);
+}
+
+.sidebar-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6366f1;
+    -fx-font-size: 16;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 24 12 32;
+    -fx-cursor: hand;
+}
+
+.sidebar-btn:hover {
+    -fx-background-color: #eef2ff;
+}
+
+.sidebar-btn-secondary {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 14;
+    -fx-padding: 8 24 8 32;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.sidebar-section {
+    -fx-text-fill: #a1a1aa;
+    -fx-font-size: 12;
+    -fx-padding: 16 0 0 32;
+    -fx-font-weight: bold;
+}
+
+/* Boutons principaux (ex: Ajouter, Rechercher) */
+.button, .main-action-btn {
+    -fx-background-color: #6366f1;
+    -fx-text-fill: #fff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20 8 20;
+    -fx-font-size: 15;
+    -fx-effect: dropshadow(gaussian, #e0e7ff, 2, 0, 0, 1);
+    -fx-cursor: hand;
+    -fx-border-width: 0;
+}
+.button:hover, .main-action-btn:hover {
+    -fx-background-color: #4f46e5;
+}
+
+/* Bouton secondaire (Réinitialiser) */
+.secondary-btn {
+    -fx-background-color: #6b7280;
+    -fx-text-fill: #fff;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20 8 20;
+    -fx-font-size: 15;
+    -fx-cursor: hand;
+}
+.secondary-btn:hover {
+    -fx-background-color: #4b5563;
+}
+
+/* Boutons d'action dans la table */
+.table-action-edit {
+    -fx-background-color: #6366f1;
+    -fx-text-fill: #fff;
+    -fx-background-radius: 6;
+    -fx-font-size: 12;
+    -fx-padding: 5 12;
+    -fx-cursor: hand;
+}
+.table-action-edit:hover {
+    -fx-background-color: #4f46e5;
+}
+.table-action-delete {
+    -fx-background-color: #f87171;
+    -fx-text-fill: #fff;
+    -fx-background-radius: 6;
+    -fx-font-size: 12;
+    -fx-padding: 5 12;
+    -fx-cursor: hand;
+}
+.table-action-delete:hover {
+    -fx-background-color: #ef4444;
+}
+.table-action-detail {
+    -fx-background-color: #818cf8;
+    -fx-text-fill: #fff;
+    -fx-background-radius: 6;
+    -fx-font-size: 12;
+    -fx-padding: 5 12;
+    -fx-cursor: hand;
+}
+.table-action-detail:hover {
+    -fx-background-color: #6366f1;
+}
+
+/* Ajoutez ici d'autres styles pour le contenu principal si besoin */

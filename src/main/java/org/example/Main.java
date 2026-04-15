@@ -41,6 +41,12 @@ public class Main extends Application {
             Tab categorieTab = new Tab("Catégories", categorieRoot);
             tabPane.getTabs().add(categorieTab);
 
+            // Onglet Dashboard
+            FXMLLoader dashboardLoader = new FXMLLoader(getClass().getResource("/Dashboard.fxml"));
+            BorderPane dashboardRoot = dashboardLoader.load();
+            Tab dashboardTab = new Tab("Dashboard", dashboardRoot);
+            tabPane.getTabs().add(dashboardTab);
+
             // Créer la scène
             Scene scene = new Scene(tabPane, 1400, 800);
 

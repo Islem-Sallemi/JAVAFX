@@ -2,21 +2,28 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
 <?import javafx.geometry.Insets?>
 
 <BorderPane xmlns="http://javafx.com/javafx/20.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.CategorieController" stylesheets="@categoriefront.css">
 
    <left>
-      <VBox spacing="20" styleClass="sidebar">
-         <VBox alignment="CENTER" spacing="10" styleClass="sidebar-logo">
-            <ImageView fitWidth="90" fitHeight="90" pickOnBounds="true" preserveRatio="true" fx:id="logoImage" />
-            <Label text="pharmaX" styleClass="sidebar-title" />
-         </VBox>
-         <VBox spacing="10" styleClass="sidebar-links">
-            <Button text="Tableau de bord" styleClass="sidebar-btn" />
-            <Button text="Produits" styleClass="sidebar-btn" />
-            <Button text="Catégories" styleClass="sidebar-btn sidebar-btn-active" />
-         </VBox>
+      <VBox spacing="20" style="-fx-background-color: #f8fafc; -fx-padding: 30 0 0 0; -fx-min-width: 220;">
+         <HBox alignment="CENTER_LEFT" spacing="10" style="-fx-padding: 0 0 20 20;">
+            <ImageView fitHeight="32" fitWidth="32" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@logo.png" />
+               </image>
+            </ImageView>
+            <Label text="Pharmax" style="-fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: #6366f1;" />
+         </HBox>
+         <Label text=" " />
+         <Button text="Dashboard" style="-fx-background-color: transparent; -fx-text-fill: #222; -fx-font-size: 15; -fx-padding: 10 20; -fx-alignment: CENTER_LEFT;" onAction="#onLinkDashboard" />
+         <Button text="Produits" style="-fx-background-color: transparent; -fx-text-fill: #222; -fx-font-size: 15; -fx-padding: 10 20; -fx-alignment: CENTER_LEFT;" onAction="#onLinkProduits" />
+         <Button text="Catégories" style="-fx-background-color: transparent; -fx-text-fill: #222; -fx-font-size: 15; -fx-padding: 10 20; -fx-alignment: CENTER_LEFT;" onAction="#onLinkCategories" />
+         <Label text=" " />
+         <Label text="FRONT OFFICE" style="-fx-font-size: 10; -fx-text-fill: #bbb; -fx-padding: 10 0 0 20;" />
+         <Button text="> Voir Produits" style="-fx-background-color: transparent; -fx-text-fill: #6366f1; -fx-font-size: 13; -fx-padding: 5 20; -fx-alignment: CENTER_LEFT;" />
       </VBox>
    </left>
 
